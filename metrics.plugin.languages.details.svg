@@ -21,23 +21,23 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="179.94378220810992" height="8" fill="#41b883"/>
-                    <rect mask="url(#languages-bar)" x="179.94378220810992" y="0" width="137.22419447191714" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="317.1679766800271" y="0" width="135.5983551090521" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="452.76633178907923" y="0" width="7.233668210920826" height="8" fill="#c6538c"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="174.11498386353156" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="174.11498386353156" y="0" width="159.37759336099586" height="8" fill="#41b883"/>
+                    <rect mask="url(#languages-bar)" x="333.4925772245274" y="0" width="120.1005071461503" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="453.5930843706777" y="0" width="6.406915629322269" height="8" fill="#c6538c"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#41b883" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Vue
+                                Python
                             </div>
                             <small>
-                                <div>75.1 kB</div>
-                                <div>39.12%</div>
+                                <div>82.1 kB</div>
+                                <div>37.85%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -49,7 +49,7 @@
                             </div>
                             <small>
                                 <div>56.6 kB</div>
-                                <div>29.48%</div>
+                                <div>26.11%</div>
                             </small>
                         </div>
                     </section>
@@ -57,13 +57,13 @@
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#41b883" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Python
+                                Vue
                             </div>
                             <small>
-                                <div>57.3 kB</div>
-                                <div>29.83%</div>
+                                <div>75.1 kB</div>
+                                <div>34.65%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -75,7 +75,7 @@
                             </div>
                             <small>
                                 <div>3.02 kB</div>
-                                <div>1.57%</div>
+                                <div>1.39%</div>
                             </small>
                         </div>
                     </section>
